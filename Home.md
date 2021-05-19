@@ -1,1 +1,1 @@
-Welcome to the Demo-Wiki wiki!
+Welcome to the Demo-Wiki!
