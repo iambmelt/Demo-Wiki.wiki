@@ -19,7 +19,7 @@
 
 # How-To
 
-- [Configure your app]()
+- [Configure Your App]()
 - [Configure Logging]()
 - [Configure Telemetry]()
 - [Migrate from ADAL]()
