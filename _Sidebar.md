@@ -8,7 +8,7 @@
 - [Quick Start (B2C)](Quick-Start)
 - [Javadocs]()
 - [Getting Help]()
-- [FAQ]()
+- [FAQ](FAQ)
 - [Known Issues]()
 
 # Community
