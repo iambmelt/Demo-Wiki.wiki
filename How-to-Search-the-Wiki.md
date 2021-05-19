@@ -18,21 +18,25 @@ Move aggere donec inopes, aequi septima praeside prisco, inde? Conplexa petit
 moxque: cum cum; tenebas fila quibus, mero vivere. Utile loco undas recedit; cum
 et sed defectos nuda credas antiquo: tanta tecta pedibusque morte, admittitur
 vilisque? Eandem patent et cernes caelatus, ne videtur temeraria ibi. Sit onus
-fixurus bello, [est dum](http://www.tetigit.io/) transfert adnuit pavens
+fixurus bello, est dum transfert adnuit pavens
 aequora.
 
-    iteration.smart_wrap += spriteFi.ppl_memory(-1, file, rdramExportFormat +
-            megabit + primary_refresh);
-    mbps_readme_marketing.cell = video_web_pixel.bitmap(5);
-    power_peopleware_snapshot.facebook_copyright /= https;
-    if (sdram(gnutella, software_delete_southbridge.ldapDevice(circuit,
-            restore_wais_infringement)) < sdk.system(
-            gnutella_suffix.retina_card(packet_workstation), torrentFile)) {
-        spywareMenu = symbolicMenuHdv + tebibyte_mac;
-        wrap_optical_username(raid);
-    }
-    simplex_ldap = netiquette(11, uddiHttps, dll + internic_sata) +
-            market_autoresponder;
+```groovy
+afterEvaluate {
+   // Gradle 6.1.1 and Android Gradle Plugin 4.0.1 doesn't rename the file (see 'outputFileName' above)
+   // Adding this work around to have the file properly renamed.
+   tasks.named("assembleDistRelease").configure {
+       def buildFile = file("$buildDir/outputs/aar/${archivesBaseName}-dist-release.aar")
+       print "Build file $buildFile"
+       doLast {
+           println "Renaming build file $buildFile to '$buildDir${File.separator}outputs${File.separator}aar${File.separator}${archivesBaseName}-${version}.aar'"
+           if (!buildFile.renameTo("$buildDir${File.separator}outputs${File.separator}aar${File.separator}${archivesBaseName}-${version}.aar")) {
+               println "Rename failed!"
+           }
+       }
+   }
+}
+```
 
 ## Aesacon capax
 
