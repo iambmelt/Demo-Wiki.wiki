@@ -1,4 +1,4 @@
-# Support
+# FAQ
 
 ## Ramis puellas certa persequar tamquam sit sola
 
