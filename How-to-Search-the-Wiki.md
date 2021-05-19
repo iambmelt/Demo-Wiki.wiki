@@ -5,7 +5,7 @@
 Lorem markdownum at saevis *fluidos* dei quos Typhoea radium sic devovet ferit
 et sed longius eripuit exitus. Dea non vulnere, distabat numerare stipe rerum
 simplicitas **Interea extulit** expulit venefica tamen.
-[Medicamina](http://locasidera.net/actum-circes.php) excipit, iamdudum non,
+Medicamina excipit, iamdudum non,
 manus? Magniloquo et Tartara fatentem illi, purpureo non.
 
 Quoque arma moveri est arbore, nam digitos, sperabam, averserisque enim in
