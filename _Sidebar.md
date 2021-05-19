@@ -1,5 +1,5 @@
 ### [Home]()
-### [Downloads]()
+### [Releases]()
 
 # Getting Started
 
