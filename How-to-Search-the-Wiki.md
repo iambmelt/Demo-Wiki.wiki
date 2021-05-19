@@ -1,5 +1,3 @@
-# How to Search the Wiki
-
 ## Ramis puellas certa persequar tamquam sit sola
 
 Lorem markdownum at saevis *fluidos* dei quos Typhoea radium sic devovet ferit
