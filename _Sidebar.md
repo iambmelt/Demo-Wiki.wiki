@@ -6,10 +6,10 @@
 - [How to search the Wiki](How-to-Search-the-Wiki)
 - [Quick Start (AAD)](Quick-Start)
 - [Quick Start (B2C)](Quick-Start)
-- [Javadocs]()
-- [Getting Help]()
+- [Javadocs](Javadocs)
+- [Getting Help](Getting-Help)
 - [FAQ](FAQ)
-- [Known Issues]()
+- [Known Issues](Known-Issues)
 
 # Community
 
