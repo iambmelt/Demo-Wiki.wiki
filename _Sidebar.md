@@ -32,6 +32,7 @@
 # Features
 
 - [Brokered Auth & SSO]()
+- [Conference Room Devices]()
 - [TenantProfiles]()
 - [FLW & Shared Device Mode]()
 - [Single & Multi-Account Mode]()
@@ -42,6 +43,12 @@
 - [Contributor License Agreement]()
 - [Roadmap]()
 - [Documentation Best Practices]()
+
+# Hardware Support
+
+- [Mobile Phones]()
+- [Conference Devices]()
+- [IoT & Headless]()
 
 # External Pages
 
